@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# environment files (secrets)
+.env*
+
+# Netlify
+.netlify/
+
+# logs / OS
+npm-debug.log*
+*.log
+.DS_Store
+Thumbs.db
+
+# TypeScript
+*.tsbuildinfo
